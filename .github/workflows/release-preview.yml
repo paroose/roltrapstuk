@@ -104,7 +104,7 @@ jobs:
           cat comment.md
 
       - name: Post preview comment
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: release-preview
           path: comment.md
